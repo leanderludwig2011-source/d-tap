@@ -1,0 +1,6 @@
+Repo anlegen: https://github.com/new
+ZIP entpacken, ALLE enthaltenen Dateien samt .github in Root hochladen.
+GitHub Actions -> Build Fabric mod -> gruener Lauf -> Artifacts -> AutoSurround-AirFast-JAR
+In der Artifact-ZIP liegt nach erfolgreichem Build die installierbare .jar.
+.java ist Quellcode, keine installierbare Mod.
+Es gibt keinen garantierten Anti-Cheat-Bypass. AirPlace funktioniert nur, wenn der Server solche Platzierung akzeptiert.

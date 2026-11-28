@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "auto_obsidian_surround",
+  "version": "${version}",
+  "name": "Auto Obsidian Surround",
+  "description": "AirPlace-first Surround mit Serverprüfung, Reach-Limit und normalem Fallback.",
+  "authors": [
+    "AutoObsidianSurround Projekt"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.autosurround.AutoSurroundClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
